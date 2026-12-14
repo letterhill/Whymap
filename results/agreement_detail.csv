@@ -1,0 +1,81 @@
+﻿cafe_id,item,gold,engine,ok,split
+C01,콘센트,많음,많음,True,dev
+C01,소음,조용함,조용함,True,dev
+C01,좌석 수,넉넉함,넉넉함,True,dev
+C01,화장실 청결,모름,모름,True,dev
+C02,콘센트,많음,많음,True,dev
+C02,소음,조용함,조용함,True,dev
+C02,좌석 수,넉넉함,넉넉함,True,dev
+C02,화장실 청결,깨끗함,깨끗함,True,dev
+C03,콘센트,많음,많음,True,dev
+C03,소음,조용함,조용함,True,dev
+C03,좌석 수,부족,모름,False,dev
+C03,화장실 청결,모름,모름,True,dev
+C04,콘센트,많음,많음,True,dev
+C04,소음,조용함,조용함,True,dev
+C04,좌석 수,넉넉함,넉넉함,True,dev
+C04,화장실 청결,모름,모름,True,dev
+C05,콘센트,모름,모름,True,dev
+C05,소음,조용함,모름,False,dev
+C05,좌석 수,모름,모름,True,dev
+C05,화장실 청결,모름,모름,True,dev
+C06,콘센트,많음,많음,True,dev
+C06,소음,조용함,의견 혼재,False,dev
+C06,좌석 수,모름,모름,True,dev
+C06,화장실 청결,모름,모름,True,dev
+C07,콘센트,모름,모름,True,dev
+C07,소음,조용함,조용함,True,dev
+C07,좌석 수,모름,모름,True,dev
+C07,화장실 청결,불결,불결,True,dev
+C08,콘센트,많음,많음,True,dev
+C08,소음,조용함,의견 혼재,False,dev
+C08,좌석 수,넉넉함,넉넉함,True,dev
+C08,화장실 청결,모름,모름,True,dev
+C09,콘센트,부족,모름,False,dev
+C09,소음,의견 혼재,조용함,False,dev
+C09,좌석 수,넉넉함,넉넉함,True,dev
+C09,화장실 청결,모름,모름,True,dev
+C10,콘센트,모름,모름,True,dev
+C10,소음,조용함,조용함,True,dev
+C10,좌석 수,넉넉함,모름,False,dev
+C10,화장실 청결,모름,모름,True,dev
+C11,콘센트,많음,많음,True,test
+C11,소음,조용함,조용함,True,test
+C11,좌석 수,부족,부족,True,test
+C11,화장실 청결,깨끗함,깨끗함,True,test
+C12,콘센트,부족,부족,True,test
+C12,소음,조용함,의견 혼재,False,test
+C12,좌석 수,모름,모름,True,test
+C12,화장실 청결,의견 혼재,모름,False,test
+C13,콘센트,많음,많음,True,test
+C13,소음,조용함,의견 혼재,False,test
+C13,좌석 수,넉넉함,넉넉함,True,test
+C13,화장실 청결,깨끗함,깨끗함,True,test
+C14,콘센트,많음,부족,False,test
+C14,소음,조용함,조용함,True,test
+C14,좌석 수,모름,모름,True,test
+C14,화장실 청결,모름,모름,True,test
+C15,콘센트,많음,많음,True,test
+C15,소음,조용함,조용함,True,test
+C15,좌석 수,부족,부족,True,test
+C15,화장실 청결,깨끗함,깨끗함,True,test
+C16,콘센트,모름,모름,True,test
+C16,소음,의견 혼재,의견 혼재,True,test
+C16,좌석 수,부족,부족,True,test
+C16,화장실 청결,모름,모름,True,test
+C17,콘센트,모름,모름,True,test
+C17,소음,의견 혼재,보통,False,test
+C17,좌석 수,넉넉함,넉넉함,True,test
+C17,화장실 청결,깨끗함,모름,False,test
+C18,콘센트,부족,부족,True,test
+C18,소음,의견 혼재,조용함,False,test
+C18,좌석 수,의견 혼재,의견 혼재,True,test
+C18,화장실 청결,의견 혼재,의견 혼재,True,test
+C19,콘센트,모름,모름,True,test
+C19,소음,시끄러움,시끄러움,True,test
+C19,좌석 수,부족,부족,True,test
+C19,화장실 청결,모름,모름,True,test
+C20,콘센트,많음,많음,True,test
+C20,소음,조용함,의견 혼재,False,test
+C20,좌석 수,부족,부족,True,test
+C20,화장실 청결,의견 혼재,깨끗함,False,test

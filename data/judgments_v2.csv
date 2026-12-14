@@ -1,0 +1,444 @@
+cafe_id,review_id,written_at,source,item,llm_value,evidence_type,condition,evidence_in_text,model,prompt
+C01,C01-R03,2025-11-03,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R03,2025-11-03,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R03,2025-11-03,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R09,2025-03-18,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R02,2026-01-03,네이버,소음,조용함,직접,점심 먹고 방문,True,gemini-3.8-flash,v2-report
+C01,C01-R13,2024-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R17,2024-05-23,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R17,2024-05-23,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R12,2024-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R18,2024-05-11,네이버,콘센트,부족,간접,,True,gemini-3.8-flash,v2-report
+C01,C01-R20,2024-01-17,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R04,2025-11-02,네이버,콘센트,부족,간접,,True,gemini-3.8-flash,v2-report
+C01,C01-R21,2023-11-26,구글,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R23,2023-03-22,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R23,2023-03-22,네이버,이용시간 제한,없음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R26,2021-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R01,2026-11-23,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R30,2020-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R29,2020-11-26,구글,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R05,2026-11-21,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R03,2026-11-22,네이버,소음,조용함,직접,2.3층,True,gemini-3.8-flash,v2-report
+C01,C01-R15,2024-06-23,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C01,C01-R15,2024-06-23,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C01,C01-R19,2024-04-17,네이버,소음,시끄러움,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R07,2026-11-19,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R07,2026-11-19,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R14,2026-11-09,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R22,2026-11-05,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R27,2026-10-26,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R30,2026-10-21,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R24,2026-10-31,네이버,좌석 수,부족,직접,2층 3층 창가뷰 자리,True,gemini-3.8-flash,v2-report
+C02,C02-R29,2026-10-23,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R37,2026-10-17,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R38,2026-10-12,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R33,2026-10-19,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R35,2026-10-18,네이버,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R42,2026-09-27,네이버,좌석 수,넉넉함,직접,1~3층,True,gemini-3.8-flash,v2-report
+C02,C02-R46,2026-09-20,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R44,2026-09-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R48,2026-09-16,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R47,2026-09-20,네이버,좌석 수,넉넉함,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R40,2026-10-09,네이버,화장실 청결,깨끗함,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R57,2026-08-11,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R53,2026-09-09,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R54,2026-09-04,네이버,좌석 수,넉넉함,직접,1인석,True,gemini-3.8-flash,v2-report
+C02,C02-R54,2026-09-04,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R56,2026-08-30,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R60,2026-06-27,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R62,2026-04-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R64,2026-03-27,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R64,2026-03-27,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R63,2026-04-03,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R72,2025-11-26,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R70,2026-01-26,구글,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C02,C02-R74,2025-11-26,구글,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R77,2025-11-21,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R76,2025-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R76,2025-11-26,구글,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R76,2025-11-26,구글,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R03,2026-09-18,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R08,2026-07-09,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R10,2025-04-06,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R09,2025-11-17,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R12,,블로그 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R07,2026-07-09,네이버,소음,조용함,간접,2층,True,gemini-3.8-flash,v2-report
+C03,C03-R01,2026-11-20,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C03,C03-R11,,블로그 (날짜 없음),콘센트,많음,직접,창가 자리,True,gemini-3.8-flash,v2-report
+C03,C03-R11,,블로그 (날짜 없음),화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R11,,블로그 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C03,C03-R13,,네이버 (날짜 없음),콘센트,부족,직접,바테이블,True,gemini-3.8-flash,v2-report
+C04,C04-R02,2026-09-17,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R03,2026-09-17,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R80,2025-10-27,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C02,C02-R80,2025-10-27,카카오,소음,조용함,간접,3층,True,gemini-3.8-flash,v2-report
+C04,C04-R07,2026-03-13,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R05,2026-07-30,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R08,2026-01-31,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R01,2026-11-17,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R01,2026-11-17,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R01,2026-11-17,네이버,소음,조용함,직접,2층,True,gemini-3.8-flash,v2-report
+C04,C04-R10,2025-12-25,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R11,2025-12-13,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R12,2025-12-07,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R15,2025-10-07,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R13,2025-12-06,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R17,2025-09-28,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R26,2024-09-11,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R30,2024-08-06,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R25,2024-10-30,카카오,소음,보통,직접,3층,True,gemini-3.8-flash,v2-report
+C04,C04-R25,2024-10-30,카카오,콘센트,많음,직접,3층,True,gemini-3.8-flash,v2-report
+C04,C04-R28,2024-08-17,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C05,C05-R02,2026-02-15,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C04,C04-R24,2024-11-06,카카오,콘센트,부족,간접,,True,gemini-3.8-flash,v2-report
+C04,C04-R24,2024-11-06,카카오,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C05,C05-R09,2024-09-21,네이버,좌석 수,넉넉함,직접,카페 페라유니크점,True,gemini-3.8-flash,v2-report
+C04,C04-R20,2025-09-16,네이버,좌석 수,넉넉함,간접,"2층, 3층",True,gemini-3.8-flash,v2-report
+C05,C05-R10,2024-09-14,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C06,C06-R03,2026-11-01,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R07,2026-10-06,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R08,2026-10-06,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R08,2026-10-06,네이버,좌석 수,부족,직접,며칠 전,True,gemini-3.8-flash,v2-report
+C06,C06-R12,2026-09-06,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R14,2023-10-09,카카오,좌석 편안함,불편함,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R05,2026-10-23,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C06,C06-R16,2022-12-02,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C06,C06-R10,2026-09-13,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R03,2026-07-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R12,2025-03-30,카카오,소음,시끄러움,직접,한가한 시간대가 아니라면 (특히 주말),True,gemini-3.8-flash,v2-report
+C07,C07-R13,2025-03-15,카카오,좌석 편안함,불편함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R09,2025-09-21,네이버,좌석 수,넉넉함,직접,일요일 오후7시쯤,True,gemini-3.8-flash,v2-report
+C07,C07-R09,2025-09-21,네이버,소음,조용함,직접,일요일 오후7시쯤,True,gemini-3.8-flash,v2-report
+C07,C07-R06,2026-02-06,네이버,콘센트,부족,간접,,True,gemini-3.8-flash,v2-report
+C07,C07-R20,2024-06-15,카카오,좌석 편안함,불편함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R23,2024-03-28,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R19,2024-10-17,카카오,좌석 편안함,불편함,직접,2인석,True,gemini-3.8-flash,v2-report
+C07,C07-R15,2025-01-04,카카오,좌석 수,부족,직접,2인석,True,gemini-3.8-flash,v2-report
+C07,C07-R15,2025-01-04,카카오,좌석 편안함,불편함,간접,2인석,True,gemini-3.8-flash,v2-report
+C07,C07-R27,2023-08-26,카카오,소음,조용함,직접,오픈시간,True,gemini-3.8-flash,v2-report
+C08,C08-R01,2026-10-23,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R31,2020-10-10,네이버,화장실 청결,불결,간접,,True,gemini-3.8-flash,v2-report
+C07,C07-R29,2022-11-25,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R29,2022-11-25,네이버,좌석 수,부족,간접,평일 2시쯤,True,gemini-3.8-flash,v2-report
+C08,C08-R02,2026-10-20,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R05,2026-10-10,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R06,2026-10-10,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R30,2020-11-08,네이버,화장실 청결,불결,간접,,True,gemini-3.8-flash,v2-report
+C08,C08-R10,2026-10-04,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R10,2026-10-04,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C07,C07-R01,2026-10-20,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R18,2026-09-06,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R15,2026-09-19,네이버,콘센트,많음,간접,,True,gemini-3.8-flash,v2-report
+C08,C08-R22,2026-08-13,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R19,2026-09-06,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R27,2026-07-05,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R37,2025-12-03,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R35,2025-12-10,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R12,2026-09-23,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C09,C09-R02,2026-11-21,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R28,2026-06-27,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C08,C08-R28,2026-06-27,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C09,C09-R01,2026-11-21,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R05,2026-10-21,네이버,좌석 수,넉넉함,간접,,True,gemini-3.8-flash,v2-report
+C09,C09-R07,2026-08-27,네이버,소음,시끄러움,직접,12시쯤,True,gemini-3.8-flash,v2-report
+C09,C09-R04,2026-10-29,네이버,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R10,2026-05-12,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R15,2026-03-09,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R09,2026-05-22,네이버,소음,조용함,직접,오늘,True,gemini-3.8-flash,v2-report
+C09,C09-R09,2026-05-22,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R20,2026-01-17,네이버,좌석 수,넉넉함,직접,야외,True,gemini-3.8-flash,v2-report
+C09,C09-R28,2025-10-25,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R29,2025-10-09,네이버,콘센트,부족,직접,지하 1층,True,gemini-3.8-flash,v2-report
+C09,C09-R31,2025-09-29,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R33,2025-08-15,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R17,2026-02-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R17,2026-02-23,네이버,소음,시끄러움,직접,중국 관광객들 떼로 몰려올 때,True,gemini-3.8-flash,v2-report
+C09,C09-R30,2025-10-04,네이버,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C09,C09-R36,2025-07-31,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R39,2024-12-28,카카오,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R38,2025-06-24,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R40,2024-08-22,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R35,2025-08-01,카카오,소음,조용함,직접,조용한 시간대,True,gemini-3.8-flash,v2-report
+C09,C09-R35,2025-08-01,카카오,소음,시끄러움,간접,사람 많은 시간대,True,gemini-3.8-flash,v2-report
+C09,C09-R41,2024-08-21,카카오,소음,조용함,직접,저녁시간,True,gemini-3.8-flash,v2-report
+C09,C09-R46,,블로그 (날짜 없음),콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C10,C10-R09,2023-12-02,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C09,C09-R27,2025-11-08,네이버,좌석 수,넉넉함,간접,,True,gemini-3.8-flash,v2-report
+C10,C10-R02,2025-02-23,네이버,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R02,2026-10-17,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R03,2026-08-18,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R03,2026-08-18,카카오,좌석 수,부족,직접,늦은 오후,True,gemini-3.8-flash,v2-report
+C11,C11-R09,2025-11-04,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R05,2026-03-02,카카오,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R07,2026-01-28,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R07,2026-01-28,네이버,좌석 수,부족,간접,오후쯤,True,gemini-3.8-flash,v2-report
+C11,C11-R10,2025-10-12,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R12,2025-07-28,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R04,2026-07-11,카카오,소음,조용함,직접,평일 오후,True,gemini-3.8-flash,v2-report
+C11,C11-R15,2025-04-17,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R17,2025-01-25,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R16,2025-02-07,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R18,2024-10-30,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R20,2024-08-17,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R23,2024-05-25,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R19,2024-10-18,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R08,2026-01-18,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R08,2026-01-18,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R22,2024-06-14,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R24,2024-05-22,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R25,2024-05-22,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R29,2024-04-15,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R31,2024-02-03,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R30,2024-02-07,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R33,2023-12-27,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R35,2023-02-21,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R40,2022-10-12,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R39,2022-12-20,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R42,2022-02-04,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R45,2021-06-02,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R44,2021-08-19,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R46,2021-05-12,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R47,2021-05-08,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R47,2021-05-08,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R47,2021-05-08,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R50,2021-03-20,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R52,2021-03-11,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R49,2021-03-23,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R54,2021-03-09,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R57,2021-01-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R53,2021-03-09,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R53,2021-03-09,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R48,2021-05-01,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R56,2021-02-25,네이버,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R36,2023-02-14,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R36,2023-02-14,네이버,콘센트,많음,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R58,2020-08-26,카카오,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C11,C11-R34,2023-03-21,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C11,C11-R55,2021-03-08,네이버,소음,조용함,간접,,True,gemini-3.8-flash,v2-report
+C12,C12-R01,2026-11-25,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R08,2026-11-15,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R07,2026-11-17,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R10,2026-11-03,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R09,2026-11-09,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R15,2026-10-03,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R18,2026-03-08,카카오,콘센트,많음,직접,일반 테이블 벽쪽,True,gemini-3.8-flash,v2-report
+C12,C12-R24,2023-08-15,카카오,콘센트,많음,직접,1인용 스터디 좌석,True,gemini-3.8-flash,v2-report
+C12,C12-R22,2025-01-22,카카오,화장실 청결,깨끗함,간접,,True,gemini-3.8-flash,v2-report
+C12,C12-R27,2022-11-27,카카오,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R01,2026-11-11,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R04,2026-09-22,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R21,2025-03-17,카카오,콘센트,부족,직접,카공 1인 좌석,True,gemini-3.8-flash,v2-report
+C13,C13-R02,2026-10-16,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R08,2026-08-10,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R09,2026-07-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R07,2026-08-11,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R18,2026-01-08,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C12,C12-R11,2026-10-19,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R19,2025-12-18,카카오,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R22,2025-05-17,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R23,2025-04-28,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R20,2025-10-19,카카오,화장실 청결,보통,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R24,2025-04-15,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R21,2025-07-10,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R10,2026-07-15,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R15,2026-04-20,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R15,2026-04-20,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R15,2026-04-20,카카오,좌석 편안함,보통,간접,,True,gemini-3.8-flash,v2-report
+C12,C12-R26,2023-05-04,카카오,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C12,C12-R26,2023-05-04,카카오,소음,시끄러움,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R36,2025-01-22,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R37,2025-01-12,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R35,2025-02-14,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R25,2025-03-17,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R38,2024-12-12,카카오,콘센트,많음,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R41,2022-12-11,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R39,2024-07-04,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R44,2021-06-12,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R44,2021-06-12,카카오,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C13,C13-R40,2023-05-22,카카오,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C13,C13-R42,2022-12-02,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R07,2025-12-30,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R05,2026-06-30,카카오,좌석 편안함,불편함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R11,2025-06-23,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R12,2025-06-09,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R04,2026-06-30,네이버,소음,조용함,직접,저녁,True,gemini-3.8-flash,v2-report
+C14,C14-R14,2025-02-18,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R19,2024-11-14,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R18,2024-11-14,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R15,2024-12-01,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R15,2024-12-01,카카오,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R16,2024-11-27,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R23,2024-11-11,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R22,2024-11-11,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R21,2024-11-11,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C14,C14-R24,2024-11-07,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R01,2026-10-17,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R02,2026-06-10,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R05,2026-01-28,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R06,2026-01-22,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R08,2025-12-19,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R11,2025-03-06,네이버,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R10,2025-03-12,네이버,소음,조용함,간접,평일 낮,True,gemini-3.8-flash,v2-report
+C15,C15-R13,2025-01-26,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R14,2025-01-17,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R14,2025-01-17,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R15,2024-11-27,네이버,좌석 수,부족,간접,평일 6시 좀 넘어서,True,gemini-3.8-flash,v2-report
+C15,C15-R18,2024-08-06,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R12,2025-02-15,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R07,2026-01-12,네이버,좌석 수,부족,간접,세시쯤,True,gemini-3.8-flash,v2-report
+C15,C15-R22,2024-05-31,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R16,2024-10-07,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R25,2024-04-14,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R24,2024-04-23,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R23,2024-05-16,네이버,좌석 수,부족,직접,아침 낮 저녁 할 거 없이,True,gemini-3.8-flash,v2-report
+C15,C15-R26,2024-04-02,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C15,C15-R29,2024-01-27,네이버,좌석 수,부족,간접,주말 3-4시쯤,True,gemini-3.8-flash,v2-report
+C15,C15-R34,,블로그 (날짜 없음),좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R34,,블로그 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R27,2024-03-03,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R33,,네이버 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R33,,네이버 (날짜 없음),좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R33,,네이버 (날짜 없음),소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R36,,블로그 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R32,2023-10-27,네이버,소음,조용함,직접,오른쪽,True,gemini-3.8-flash,v2-report
+C15,C15-R37,,블로그 (날짜 없음),콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R35,,블로그 (날짜 없음),콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R04,2026-01-18,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C15,C15-R30,2024-01-13,네이버,좌석 수,부족,간접,주말,True,gemini-3.8-flash,v2-report
+C16,C16-R10,2025-02-10,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R11,2025-02-03,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R11,2025-02-03,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R09,2025-06-20,네이버,소음,조용함,직접,비오는 날,True,gemini-3.8-flash,v2-report
+C16,C16-R05,2026-01-09,카카오,소음,보통,간접,"2층, 다른분들이 수다떨면",True,gemini-3.8-flash,v2-report
+C16,C16-R07,2025-11-26,구글,좌석 수,부족,간접,식당 안,True,gemini-3.8-flash,v2-report
+C16,C16-R08,2025-07-31,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C16,C16-R21,2021-11-26,구글,소음,시끄러움,간접,,True,gemini-3.8-flash,v2-report
+C16,C16-R23,2021-11-26,구글,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R16,2024-11-26,구글,소음,시끄러움,직접,인기많아지니,True,gemini-3.8-flash,v2-report
+C16,C16-R16,2024-11-26,구글,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C16,C16-R16,2024-11-26,구글,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R01,2026-10-09,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R02,2026-09-13,네이버,소음,시끄러움,직접,주말,True,gemini-3.8-flash,v2-report
+C17,C17-R09,2026-04-13,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C16,C16-R20,2021-11-26,구글,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C17,C17-R03,2026-08-31,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R03,2026-08-31,카카오,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R06,2026-07-28,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C17,C17-R19,2025-08-26,카카오,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R26,2025-04-25,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R15,2025-12-14,카카오,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C17,C17-R12,2026-02-21,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C17,C17-R20,2025-08-20,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C17,C17-R28,2025-02-01,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R29,2025-01-04,네이버,좌석 수,부족,간접,주말 오후,True,gemini-3.8-flash,v2-report
+C17,C17-R32,2024-09-24,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R33,2024-08-10,카카오,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C17,C17-R35,2024-05-07,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R03,2026-09-20,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R07,2026-05-01,카카오,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C18,C18-R02,2026-10-09,네이버,화장실 청결,불결,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R01,2026-11-09,카카오,소음,보통,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R12,2026-04-18,카카오,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C18,C18-R11,2026-04-18,카카오,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C18,C18-R10,2026-04-25,네이버,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C18,C18-R09,2026-04-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R09,2026-04-26,구글,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R13,2026-04-15,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R17,2026-02-10,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R15,2026-04-10,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R20,2025-12-24,카카오,화장실 청결,불결,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R24,2025-11-25,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R23,2025-11-26,구글,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R05,2026-07-28,카카오,좌석 수,부족,간접,연희점,True,gemini-3.8-flash,v2-report
+C18,C18-R30,2025-05-25,네이버,좌석 수,부족,직접,내부,True,gemini-3.8-flash,v2-report
+C18,C18-R25,2025-09-29,네이버,소음,조용함,직접,"월요일 저녁, 2층",True,gemini-3.8-flash,v2-report
+C18,C18-R29,2025-06-01,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R29,2025-06-01,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R19,2025-12-25,네이버,좌석 수,부족,간접,낮시간,True,gemini-3.8-flash,v2-report
+C18,C18-R34,2025-04-20,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R34,2025-04-20,네이버,이용시간 제한,있음,직접,주말,True,gemini-3.8-flash,v2-report
+C18,C18-R35,2025-04-09,네이버,좌석 수,넉넉함,직접,테라스,True,gemini-3.8-flash,v2-report
+C18,C18-R37,2025-02-21,카카오,좌석 수,부족,간접,평일 저녁시간대,True,gemini-3.8-flash,v2-report
+C18,C18-R36,2025-04-08,카카오,이용시간 제한,있음,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R39,2025-01-02,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R43,2024-11-10,카카오,이용시간 제한,있음,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R38,2025-02-15,네이버,이용시간 제한,있음,직접,대기손님이 있음,True,gemini-3.8-flash,v2-report
+C18,C18-R46,2024-10-19,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R45,2024-10-25,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R48,2024-10-05,네이버,좌석 수,넉넉함,직접,테라스,True,gemini-3.8-flash,v2-report
+C18,C18-R49,2024-10-03,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R28,2025-06-20,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R28,2025-06-20,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R47,2024-10-19,카카오,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R53,2024-08-28,카카오,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R53,2024-08-28,카카오,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R60,2024-04-28,네이버,좌석 수,부족,직접,안쪽,True,gemini-3.8-flash,v2-report
+C18,C18-R57,2024-07-01,카카오,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R62,2024-03-24,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R64,2024-03-04,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R65,2024-02-24,카카오,소음,보통,직접,오후2시를 제외하면,True,gemini-3.8-flash,v2-report
+C18,C18-R55,2024-08-13,카카오,소음,시끄러움,간접,평일 오후 4시,True,gemini-3.8-flash,v2-report
+C18,C18-R67,2024-02-18,네이버,소음,조용함,직접,계단 옆의 공간,True,gemini-3.8-flash,v2-report
+C18,C18-R68,2024-02-09,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R68,2024-02-09,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R61,2024-04-05,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R61,2024-04-05,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R66,2024-02-19,카카오,좌석 수,넉넉함,직접,평일 14시경,True,gemini-3.8-flash,v2-report
+C18,C18-R63,2024-03-17,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R71,2024-01-26,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R69,2024-02-03,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R84,2023-10-17,네이버,소음,조용함,직접,평일 저녁,True,gemini-3.8-flash,v2-report
+C18,C18-R74,2023-12-24,네이버,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R79,2023-11-26,구글,소음,시끄러움,간접,매장 내부,True,gemini-3.8-flash,v2-report
+C18,C18-R82,2023-11-09,네이버,소음,조용함,직접,비오는날이고 퇴근 후 평일 저녁시간,True,gemini-3.8-flash,v2-report
+C18,C18-R85,2023-10-07,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R89,2023-08-21,네이버,좌석 편안함,편함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R87,2023-09-28,네이버,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R86,2023-10-01,카카오,소음,보통,직접,주말 점심쯤,True,gemini-3.8-flash,v2-report
+C18,C18-R90,2023-08-20,카카오,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R90,2023-08-20,카카오,좌석 수,부족,직접,1층,True,gemini-3.8-flash,v2-report
+C18,C18-R94,2023-05-16,카카오,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R81,2023-11-19,네이버,좌석 수,부족,간접,매번,True,gemini-3.8-flash,v2-report
+C18,C18-R81,2023-11-19,네이버,좌석 수,넉넉함,직접,일찍 왔더니,True,gemini-3.8-flash,v2-report
+C18,C18-R91,2023-08-06,네이버,좌석 수,부족,간접,비가 많이 오는 날,True,gemini-3.8-flash,v2-report
+C18,C18-R97,2023-03-13,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R97,2023-03-13,카카오,콘센트,많음,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R96,2023-03-15,카카오,소음,시끄러움,직접,평일 오후,True,gemini-3.8-flash,v2-report
+C18,C18-R96,2023-03-15,카카오,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R96,2023-03-15,카카오,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C18,C18-R96,2023-03-15,카카오,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R02,2025-05-18,네이버,소음,조용함,직접,일요일,True,gemini-3.8-flash,v2-report
+C19,C19-R05,2024-09-06,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R03,2025-02-25,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R07,2024-03-03,네이버,소음,조용함,직접,일요일,True,gemini-3.8-flash,v2-report
+C19,C19-R12,2019-11-26,구글,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R10,2019-11-26,구글,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R08,2023-11-07,네이버,소음,시끄러움,직접,,True,gemini-3.8-flash,v2-report
+C19,C19-R08,2023-11-07,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C18,C18-R99,2023-02-17,카카오,콘센트,부족,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R04,2026-07-06,네이버,화장실 청결,깨끗함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R10,2026-04-26,구글,화장실 청결,불결,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R09,2026-05-25,네이버,좌석 수,부족,간접,주말 오후,True,gemini-3.8-flash,v2-report
+C20,C20-R11,2026-04-01,네이버,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R16,2025-09-10,네이버,소음,조용함,직접,스터디존,True,gemini-3.8-flash,v2-report
+C20,C20-R14,2025-11-30,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C20,C20-R20,2025-07-09,네이버,소음,조용함,직접,4층,True,gemini-3.8-flash,v2-report
+C20,C20-R17,2025-09-02,네이버,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R22,2025-06-10,네이버,소음,조용함,간접,4층,True,gemini-3.8-flash,v2-report
+C20,C20-R23,2025-05-10,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R25,2025-03-28,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R24,2025-04-25,네이버,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C20,C20-R01,2026-11-11,네이버,소음,조용함,간접,3~4층,True,gemini-3.8-flash,v2-report
+C20,C20-R18,2025-08-20,네이버,좌석 편안함,편함,간접,,True,gemini-3.8-flash,v2-report
+C20,C20-R34,2024-10-30,네이버,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R36,2023-11-26,구글,좌석 수,부족,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R29,2024-12-05,네이버,좌석 수,부족,간접,저녁시간대,True,gemini-3.8-flash,v2-report
+C20,C20-R29,2024-12-05,네이버,소음,보통,간접,,True,gemini-3.8-flash,v2-report
+C20,C20-R40,2022-11-26,구글,콘센트,많음,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R40,2022-11-26,구글,좌석 수,넉넉함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R41,2022-11-26,구글,소음,조용함,직접,,True,gemini-3.8-flash,v2-report
+C20,C20-R37,2023-11-26,구글,좌석 수,부족,간접,1층,True,gemini-3.8-flash,v2-report
+C20,C20-R02,2026-11-11,네이버,소음,조용함,직접,3~4층,True,gemini-3.8-flash,v2-report
+C20,C20-R32,2024-11-26,구글,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report
+C19,C19-R11,2019-11-26,구글,좌석 수,부족,간접,,True,gemini-3.8-flash,v2-report

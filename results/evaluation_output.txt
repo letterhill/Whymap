@@ -1,0 +1,27 @@
+overall      64/80 (80%)
+dev          33/40 (82%)
+test         31/40 (78%)
+precision of confirmed verdicts 39/44 (89%)
+gold=unknown cells where engine invented a value: 0/22
+errors that are abstentions (engine unknown/mixed): 11/16
+
+per attribute:
+         sum  count
+item              
+소음       11     20
+좌석 수     18     20
+콘센트      18     20
+화장실 청결   17     20
+
+confusion (rows = gold, cols = engine):
+ engine  깨끗함  넉넉함  많음  모름  보통  부족  불결  시끄러움  의견 혼재  조용함
+gold                                                  
+깨끗함       4    0   0   1   0   0   0     0      0    0
+넉넉함       0    7   0   1   0   0   0     0      0    0
+많음        0    0  10   0   0   1   0     0      0    0
+모름        0    0   0  22   0   0   0     0      0    0
+부족        0    0   0   2   0   7   0     0      0    0
+불결        0    0   0   0   0   0   1     0      0    0
+시끄러움      0    0   0   0   0   0   0     1      0    0
+의견 혼재     1    0   0   1   1   0   0     0      3    2
+조용함       0    0   0   1   0   0   0     0      5    9

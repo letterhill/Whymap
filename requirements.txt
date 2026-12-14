@@ -1,0 +1,2 @@
+pandas>=2.0
+google-genai>=1.0   # only for extraction/extract_reviews.py
