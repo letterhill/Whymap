@@ -7,7 +7,7 @@
 Term project · Human–AI Interaction course, Ewha Womans University (Fall 2026) · team project
 **Live prototype:** https://claude.ai/artifact/1Kq4vF2paNk7KpJb7SiPoG
 
-<!-- Add a screenshot here: docs/prototype.png -->
+![WhyMap prototype screens](docs/screens.png)
 
 ---
 
